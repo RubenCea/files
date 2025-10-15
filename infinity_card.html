@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Plantilla Tarjeta Infinity</title>
+<style>
+  body {
+    background: #f0f0f0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    font-family: 'Orbitron', sans-serif;
+  }
+  .card {
+    width: 700px;
+    background: #ffffff;
+    border: 1px solid #999;
+    border-radius: 10px;
+    color: #000;
+    overflow: hidden;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    position: relative;
+    padding: 15px;
+  }
+  .header {
+    display: flex;
+    align-items: center;
+    background-color: #e0e0e0;
+    border-radius: 6px;
+    margin-bottom: 5px;
+    border: 1px solid #bbb;
+  }
+  .icon {
+    width: 50px;
+    height: 50px;
+    background-color: #fff;
+    border-right: 1px solid #bbb;
+    border-radius: 6px 0 0 6px;
+  }
+  .unit-header {
+    display: flex;
+    width: 100%;
+  }
+  .unit-name {
+    width: 75%;
+    border-left: 1px solid #bbb;
+    border-right: 1px solid #bbb;
+    text-align: center;
+    font-size: 1.3em;
+    font-weight: bold;
+    padding: 5px;
+  }
+  .cap-box, .cost-box {
+    width: 12.5%;
+    text-align: center;
+    border-right: 1px solid #bbb;
+    padding: 5px;
+    font-weight: bold;
+  }
+  .cost-box:last-child {
+    border-right: none;
+  }
+  .stats {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 8px;
+  }
+  .stats th, .stats td {
+    border: 1px solid #bbb;
+    text-align: center;
+    padding: 4px;
+  }
+  .stats th {
+    background-color: #ddd;
+  }
+  .section {
+    background-color: #e0e0e0;
+    padding: 6px;
+    border-radius: 6px;
+    margin-bottom: 6px;
+  }
+  .section h3 {
+    margin: 0 0 4px;
+    font-size: 1em;
+    letter-spacing: 1px;
+  }
+  .armamento-table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #f9f9f9;
+  }
+  .armamento-table th, .armamento-table td {
+    border: 1px solid #bbb;
+    text-align: center;
+    padding: 4px;
+  }
+  .armamento-table th {
+    background-color: #e0e0e0;
+    letter-spacing: 1px;
+  }
+</style>
+</head>
+<body>
+  <div class="card">
+    <div class="header">
+      <div class="icon"></div>
+      <div class="unit-header">
+        <div class="unit-name">UNIT NAME</div>
+        <div class="cap-box">CAP:</div>
+        <div class="cost-box">C:</div>
+      </div>
+    </div>
+
+    <table class="stats">
+      <tr>
+        <th>MOV</th><th>CC</th><th>BS</th><th>PH</th><th>WiP</th><th>ARM</th><th>PB</th><th>BTS</th><th>STR</th><th>S</th>
+      </tr>
+      <tr>
+        <td> </td><td> </td><td> </td><td> </td><td> </td><td> </td><td> </td><td> </td><td> </td><td> </td>
+      </tr>
+    </table>
+
+    <div class="section">
+      <h3>Equipment | Skills</h3>
+      <table class="armamento-table">
+        <tr><td style="height:18px;"> </td></tr>
+        <tr><td style="height:18px;"> </td></tr>
+      </table>
+    </div>
+
+    <div class="section">
+      <h3>Weapons</h3>
+      <table class="armamento-table">
+        <tr>
+          <th>Name</th>
+          <th>Range</th>
+          <th>PS</th>
+          <th>B</th>
+          <th>Ammo</th>
+          <th>Traits</th>
+        </tr>
+        <tr><td> </td><td> </td><td> </td><td> </td><td> </td><td> </td></tr>
+        <tr><td> </td><td> </td><td> </td><td> </td><td> </td><td> </td></tr>
+        <tr><td> </td><td> </td><td> </td><td> </td><td> </td><td> </td></tr>
+        <tr><td> </td><td> </td><td> </td><td> </td><td> </td><td> </td></tr>
+        <tr><td> </td><td> </td><td> </td><td> </td><td> </td><td> </td></tr>
+      </table>
+    </div>
+  </div>
+</body>
+</html>
